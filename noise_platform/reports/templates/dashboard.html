@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dashboard</title>
+    <style>
+        body { font-family: Arial; background: #f4f6f9; }
+        .box {
+            background: white;
+            padding: 20px;
+            margin: 20px;
+            border-radius: 10px;
+            display: inline-block;
+            width: 200px;
+            text-align: center;
+            box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+        }
+    </style>
+</head>
+<body>
+
+<h1 style="text-align:center;">Analytics Dashboard</h1>
+
+<div class="box">
+    <h2>{{ avg_noise|floatformat:1 }}</h2>
+    <p>Average Noise (dB)</p>
+</div>
+
+<div class="box">
+    <h2>{{ high_noise }}</h2>
+    <p>High Noise Areas</p>
+</div>
+
+<div class="box">
+    <h2>{{ total_reports }}</h2>
+    <p>Total Reports</p>
+</div>
+
+</body>
+</html>
